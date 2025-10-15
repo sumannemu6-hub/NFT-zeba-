@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="#"><img src="./images/NFT logo.png" alt=""></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mx-auto mb-3 mb-lg-0">
+            <form action="">
+              <input class="form-control me-2 px-2  " type="search" placeholder="Search By Anything"
+                aria-label="Search" />
+            </form>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Blogs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Pages</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">NFT Collection</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Products</a>
+            </li>
+          </ul>
+          <div class="navbar-buttons">
+            <button class="btn btn-pink">Log In</button>
+            <button class="btn border border-btn-pink">
+              Create NFT
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="banner section-padding bg-black text-white">
+      <div class="container-xl">
+      <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <h1 class="display-5 fw-bold text-white mb-4 main-heading"> Discover rare artworks
+                            by world class artists
+                        </h1>
+                        <p class="lead text-secondary mb-4 main-para" style="max-width: 480px;">
+                            Ethrik, a Global B2B SaaS, empowers you to launch your own white label NFT store or NFT
+                            Marketplace without any technical knowledge.
+                        </p>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="btn btn-pink btn-background text-white px-4"
+                                style=" border-radius: 10px;">Place A Bid</a>
+                            <a href="#" class="btn btn-outline-light px-4 py-2 fw-semibold"
+                                style="border-radius: 10px;">View Artwork</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="row g-3">
+                            <div class="col-6 d-flex flex-column gap-3">
+                                <img src="./images/banner-1.png" class="img-fluid rounded-4" alt="Art 1">
+                                <img src="./images/banner-2.png" class="img-fluid rounded-4" alt="Art 2">
+                            </div>
+                            <div class="col-6">
+                                <img src="./images/banner-3.png" class="img-fluid rounded-4 h-100 object-fit-cover"
+                                    alt="Art 3" >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+      </div>
+      </div>
+    </section>
+    <section class="artwork section-padding bg-black text-white">
+      <div class="container">
+        <div class="text-part d-flex justify-content-between">
+          <h3>Latest Artwork</h3>
+          <div class="arrow-buttons align-content-center">
+            <button class="btn border">
+              <i class="ri-arrow-left-s-line  text-white"></i>
+            </button>
+            <button class="btn border">
+              <i class="ri-arrow-right-s-line text-white"></i>
+            </button>
+          </div>
+        </div>
+        <div class="images-part">
+          <div class="row my-4">
+            <figure class="rounded-md overflow-hidden">
+              <img src="./images/image-part-1.png" alt="" />
+            </figure>
+            <figure class="rounded-md overflow-hidden">
+              <img src="./images/image-part-2.png" alt="" />
+            </figure>
+            <figure class="rounded-md overflow-hidden">
+              <img src="./images/image-part-3.png" alt="" />
+            </figure>
+            <figure class="rounded-md overflow-hidden">
+              <img class="bg-white" src="./images/image-part-4.png" alt="" />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="auction section-padding bg-black text-white">
+      <div class="container-xl">
+        <div class="text-part d-flex justify-content-between">
+          <h3>Live Auction</h3>
+          <div class="arrow-buttons align-content-center">
+            <button class="btn border">
+              <i class="ri-arrow-left-s-line text-white"></i>
+            </button>
+            <button class="btn border">
+              <i class="ri-arrow-right-s-line text-white"></i>
+            </button>
+          </div>
+        </div>
+        <div class="cards-parts">
+          <div class="row gap-5 py-3">
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/auction-2.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div class="text-part-1">
+                  <p>Avril15.eth</p>
+                  <p class="">14 Hours Left</p>
+                </div>
+                <div class="text-part-2">
+                  <p class="text-end text-success"> 4.4Eth</p>
+                  <a href="#" class="designation">Place a bid</a>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/auction-1.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div class="text-part-1">
+                  <p>ClonX#8970</p>
+                  <p class="">14 Hours Left</p>
+                </div>
+                <div class="text-part-2">
+                  <p class="text-end text-success"> 4.4Eth</p>
+                  <a href="#" class="designation">Place a bid</a>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/auction-3.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div class="text-part-1">
+                  <p>Plur#3518</p>
+                  <p class="">14 Hours Left</p>
+                </div>
+                <div class="text-part-2">
+                  <p class="text-end text-success"> 4.4Eth</p>
+                  <a href="#" class="designation">Place a bid</a>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/auction-4.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div class="text-part-1">
+                  <p>BirdX#2378</p>
+                  <p class="">14 Hours Left</p>
+                </div>
+                <div class="text-part-2">
+                  <p class="text-end text-success"> 4.4Eth</p>
+                  <a href="#" class="designation">Place a bid</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+    <section class="collection section-padding bg-black">
+      <div class="container">
+        <h2 class="text-white">Top Collection</h2>
+        <div class="row g-3 my-3">
+          <div class="col-12 col-lg-4 col-md-6 col-sm-2">
+            <div
+              class="container--inside d-flex align-items-center justify-content-between px-3 rounded-2 text-white border border-secondary">
+              <figure>
+                <img src="./images/profile-1.png" alt="">
+              </figure>
+              <div class="text-part1">
+                <p>Bored Ape Yatch Club</p>
+                <p class="opacity-50">Floor Price: 85 ETH</p>
+              </div>
+              <div class="text-part2 my-1">
+                <p>3.4K ETH</p>
+                <p class="text-success rounded-5 border border-secondary">+38.3%</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4 col-md-6 col-sm-2">
+            <div
+              class="container--inside container-2 d-flex align-items-center justify-content-between px-3 rounded-2 text-white border border-secondary">
+              <figure>
+                <img src="./images/profile-2.png" alt="">
+              </figure>
+              <div class="text-part1">
+                <p>Bored Ape Yatch Club</p>
+                <p class="opacity-50">Floor Price: 85 ETH</p>
+              </div>
+              <div class="text-part2 my-1">
+                <p>3.4K ETH</p>
+                <p class="text-danger rounded-5 border border-secondary px-2">-4.9%</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4 col-md-6 col-sm-2">
+            <div
+              class="container--inside container-2 d-flex align-items-center justify-content-between px-3 rounded-2 text-white border border-secondary">
+              <figure>
+                <img src="./images/profile-3 1.png" alt="">
+              </figure>
+              <div class="text-part1">
+                <p>PROOF Collective</p>
+                <p class="opacity-50">Floor Price: 85 ETH</p>
+              </div>
+              <div class="text-part2 my-1">
+                <p>7.1K ETH</p>
+                <p class="text-success rounded-5 border border-secondary">+19.4%</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4 col-md-6 col-sm-2">
+            <div
+              class="container--inside container-2 d-flex align-items-center justify-content-between px-3 rounded-2 text-white border border-secondary">
+              <figure>
+                <img src="./images/profile-5 1.png" alt="">
+              </figure>
+              <div class="text-part1">
+                <p>Azuki</p>
+                <p class="opacity-50">Floor Price: 85 ETH</p>
+              </div>
+              <div class="text-part2 mx-3">
+                <p>7.1K ETH</p>
+                <p class="text-success rounded-5 border border-secondary">+19.4%</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4 col-md-6 col-sm-2">
+            <div
+              class="container--inside container-2 d-flex align-items-center justify-content-between px-3 rounded-2 text-white border border-secondary">
+              <figure>
+                <img src="./images/profile-6 1.png" alt="">
+              </figure>
+              <div class="text-part1">
+                <p>Doodles</p>
+                <p class="opacity-50">Floor Price: 85 ETH</p>
+              </div>
+              <div class="text-part2 mx-4">
+                <p>7.1K ETH</p>
+                <p class="text-success rounded-5 border border-secondary">+29.4%</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4 col-md-6 col-sm-2">
+            <div
+              class="container--inside container-2 d-flex align-items-center justify-content-between px-3 rounded-2 text-white border border-secondary">
+              <figure>
+                <img src="./images/profile-2 1.png" alt="">
+              </figure>
+              <div class="text-part1">
+                <p>Goblintown.wtf</p>
+                <p class="opacity-50">Floor Price: 85 ETH</p>
+              </div>
+              <div class="text-part2 mx-4">
+                <p>2.1K ETH</p>
+                <p class="text-success rounded-5 border border-secondary">+19.2%</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4 col-md-6 col-sm-2">
+            <div
+              class="container--inside container-2 d-flex align-items-center justify-content-between px-3 rounded-2 text-white border border-secondary">
+              <figure>
+                <img src="./images/profile-7 1.png" alt="">
+              </figure>
+              <div class="text-part1">
+                <p>CryptoPunks</p>
+                <p class="opacity-50">Floor Price: 85 ETH</p>
+              </div>
+              <div class="text-part2 mx-4">
+                <p>1.1K ETH</p>
+                <p class="text-success rounded-5 border border-secondary">+22.4%</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4 col-md-6 col-sm-2">
+            <div
+              class="container--inside container-2 d-flex align-items-center justify-content-between px-3 rounded-2 text-white border border-secondary">
+              <figure>
+                <img src="./images/profile-8 1.png" alt="">
+              </figure>
+              <div class="text-part1">
+                <p>Shitbeast</p>
+                <p class="opacity-50">Floor Price: 85 ETH</p>
+              </div>
+              <div class="text-part2 mx-4">
+                <p>1.6K ETH</p>
+                <p class="text-success rounded-5 border border-secondary">+33.6%</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4 col-md-6 col-sm-2">
+            <div
+              class="container--inside container-2 d-flex align-items-center justify-content-between px-3 rounded-2 text-white border border-secondary">
+              <figure>
+                <img src="./images/profile-9 1.png" alt="">
+              </figure>
+              <div class="text-part1">
+                <p>Shitbeast</p>
+                <p class="opacity-50">Floor Price: 85 ETH</p>
+              </div>
+              <div class="text-part2 mx-4">
+                <p>1.9K ETH</p>
+                <p class="text-danger rounded-5 border border-secondary px-2">-9.4%</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="NFT section-padding bg-black text-white">
+      <div class="container-xl">
+        <div class="text-part d-flex justify-content-between">
+          <h3>Live Auction</h3>
+        </div>
+        <div class="cards-parts">
+          <div class="row part-1 gap-5 py-3">
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/auction-2.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div class="text-part-1">
+                  <p>Avril15.eth</p>
+                  <p class="opacity-50">14 Hours Left</p>
+                </div>
+                <div class="text-part-2">
+                  <p class="text-end text-success"> 4.4Eth</p>
+                  <button class="btn text-center bg-warning"> Place a bid</button>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/auction-1.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div class="text-part-1">
+                  <p>ClonX#8970</p>
+                  <p class="opacity-50">14 Hours Left</p>
+                </div>
+                <div class="text-part-2">
+                  <p class="text-end text-success"> 4.4Eth</p>
+                  <button class="btn text-center bg-warning"> Place a bid</button>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/auction-3.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div class="text-part-1">
+                  <p>Plur#3518</p>
+                  <p class="opacity-50">14 Hours Left</p>
+                </div>
+                <div class="text-part-2">
+                  <p class="text-end text-success"> 4.4Eth</p>
+                  <button class="btn text-center bg-warning"> Place a bid</button>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/auction-4.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div class="text-part-1">
+                  <p>BirdX#2378</p>
+                  <p class="opacity-50">14 Hours Left</p>
+                </div>
+                <div class="text-part-2">
+                  <p class="text-end text-success"> 4.4Eth</p>
+                  <button class="btn text-center bg-warning"> Place a bid</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row part-2 gap-5 py-3">
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/image2-1.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div class="text-part-1">
+                  <p>Apes15.eth</p>
+                  <p class="opacity-50">14 Hours Left</p>
+                </div>
+                <div class="text-part-2">
+                  <p class="text-end text-success"> 4.4Eth</p>
+                  <button class="btn text-center bg-warning"> Place a bid</button>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/image2-2.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div class="text-part-1">
+                  <p>Egao#3518</p>
+                  <p class="opacity-50">14 Hours Left</p>
+                </div>
+                <div class="text-part-2">
+                  <p class="text-end text-success"> 0.1Eth</p>
+                  <button class="btn text-center bg-warning"> Place a bid</button>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/image2-3.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div class="text-part-1">
+                  <p>HapeX#2378</p>
+                  <p class="opacity-50">14 Hours Left</p>
+                </div>
+                <div class="text-part-2">
+                  <p class="text-end text-success"> 0.1Eth</p>
+                  <button class="btn text-center bg-warning"> Place a bid</button>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/image2-4.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div class="text-part-1">
+                  <p>ClonX#8970</p>
+                  <p class="opacity-50">14 Hours Left</p>
+                </div>
+                <div class="text-part-2">
+                  <p class="text-end text-success"> 0.2Eth</p>
+                  <button class="btn text-center bg-warning"> Place a bid</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+    <section class="categories section-padding bg-black text-white">
+      <div class="container-xl">
+        <div class="text-part d-flex justify-content-between">
+          <h3>Popular Categories</h3>
+          <div class="arrow-buttons align-content-center">
+            <button class="btn border">
+              <i class="ri-arrow-left-s-line text-white"></i>
+            </button>
+            <button class="btn border">
+              <i class="ri-arrow-right-s-line text-white"></i>
+            </button>
+          </div>
+        </div>
+        <div class="cards-parts">
+          <div class="row gap-5 py-3">
+            <div class="card px-3 py-2 bg-dark  text-white" style="width: 18rem;">
+              <img src="./images/metaverse.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-center">
+                <div class="text-part-1">
+                  <p class="h5">Metaverse</p>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/Photography.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-center">
+                <div class="text-part-1">
+                  <p class="h5">Photography</p>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/Digital Art.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-center">
+                <div class="text-part-1">
+                  <p class="h5">Digital Art</p>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-2 bg-dark border border-secondary text-white" style="width: 18rem;">
+              <img src="./images/image.png" class="card-img-top" alt="...">
+              <div class="card-body d-flex align-items-center justify-content-center">
+                <div class="text-part-1">
+                  <p class="h5">Etherium</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+    <section class="sell-nft section-padding bg-black text-white">
+      <div class="container-xl">
+        <div class="text-content d-flex align-items-center justify-content-center">
+          <h2>Create and Sell Your NFTs</h2>
+        </div>
+        <div class="card-section my-3">
+          <div class="row gap-3">
+            <div class="carding  bg-dark px-3 py-3 rounded-2">
+              <figure>
+                <img src="./images/icon-1.png" alt="">
+              </figure>
+              <div class="text-section">
+                <h4>Set Up Your Wallet</h4>
+                <p class="opacity-50 fs-6">Once you've set up your wallet
+                  of choice, connect it to OpenSea
+                  by clicking the wallet icon in the
+                  top right corner. Learn about the
+                  wallets we support.</p>
+              </div>
+            </div>
+            <div class="carding  bg-dark px-3 py-3 rounded-2">
+              <figure>
+                <img src="./images/icon-2.png" alt="">
+              </figure>
+              <div class="text-section">
+                <h4>Create Your Collection</h4>
+                <p class="opacity-50 fs-6">Once you've set up your wallet
+                  of choice, connect it to OpenSea
+                  by clicking the wallet icon in the
+                  top right corner. Learn about the
+                  wallets we support.</p>
+              </div>
+            </div>
+            <div class="carding  bg-dark px-3 py-3 rounded-2">
+              <figure>
+                <img src="./images/icon-3.png" alt="">
+              </figure>
+              <div class="text-section">
+                <h4>Add your NFT's</h4>
+                <p class="opacity-50 fs-6">Once you've set up your wallet
+                  of choice, connect it to OpenSea
+                  by clicking the wallet icon in the
+                  top right corner. Learn about the
+                  wallets we support.</p>
+              </div>
+            </div>
+            <div class="carding  bg-dark px-3 py-3 rounded-2">
+              <figure>
+                <img src="./images/icon-4.png" alt="">
+              </figure>
+              <div class="text-section">
+                <h4>List Them for sale</h4>
+                <p class="opacity-50 fs-6">Once you've set up your wallet
+                  of choice, connect it to OpenSea
+                  by clicking the wallet icon in the
+                  top right corner. Learn about the
+                  wallets we support.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="categories section-padding bg-black text-white">
+      <div class="container-xl">
+        <div class="text-part d-flex justify-content-between">
+          <h3>Latest Articles</h3>
+          <div class="arrow-buttons align-content-center">
+            <button class="btn border">
+              <i class="ri-arrow-left-s-line text-white"></i>
+            </button>
+            <button class="btn border">
+              <i class="ri-arrow-right-s-line text-white"></i>
+            </button>
+          </div>
+        </div>
+        <div class="cards-parts">
+          <div class="row gap-2 py-3">
+            <div class="card px-3 py-3 bg-dark  text-white" style="width: 27rem;">
+              <figure>
+                <img src="./images/artoicle-1.png" class="card-img-top" alt="...">
+              </figure>
+              <div class="card-body ">
+                <div class="text-part-1">
+                  <p class="h5">6 Things You Didn’t Know You
+                    Could Do NEXA</p>
+                  <p class="opacity-50">If You’re reading this , You’ve Probably Listed
+                    bought, and sold on NEXA! Crowds are starting to
+                    gather at</p>
+                  <div class="last-section d-flex gap-3">
+                    <p>Learn More</p>
+                    <p class="circle"><i class="ri-arrow-right-up-line"></i></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-3 bg-dark  text-white" style="width: 27rem;">
+              <figure>
+                <img src="./images/artoicle-2.png" class="card-img-top" alt="...">
+              </figure>
+              <div class="card-body ">
+                <div class="text-part-1">
+                  <p class="h5">Announcing Our $100m Raise,
+                    Led By A1Studio</p>
+                  <p class="opacity-50">If You’re reading this , You’ve Probably Listed
+                    bought, and sold on NEXA! Crowds are starting to
+                    gather at</p>
+                  <div class="last-section d-flex gap-3">
+                    <p>Learn More</p>
+                    <p class="circle"><i class="ri-arrow-right-up-line"></i></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card px-3 py-3 bg-dark  text-white" style="width: 27rem;">
+              <figure>
+                <img src="./images/artoicle-3.png" class="card-img-top" alt="...">
+              </figure>
+              <div class="card-body ">
+                <div class="text-part-1">
+                  <p class="h5">The Biggest Drop In Time Square
+                    Since New Year</p>
+                  <p class="opacity-50">If You’re reading this , You’ve Probably Listed
+                    bought, and sold on NEXA! Crowds are starting to
+                    gather at</p>
+                  <div class="last-section d-flex gap-3">
+                    <p>Learn More</p>
+                    <p class="circle"><i class="ri-arrow-right-up-line"></i></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+  </main>
+  <footer class="bg-black text-white section-padding">
+    <div class="container-xl">
+      <div class="row">
+        <div class="col">
+          <figure>
+            <img src="./images/NFT logo.png" alt="">
+          </figure>
+          <p>
+            The world’s first and largest digital marketplace for
+            crypto collectibles and non-fungible tokens (NFTs).
+            Buy, sell, and discover exclusive digital items.
+          </p>
+        </div>
+        <div class="col">
+          <h5>Marketplaces</h5>
+          <p>Explore</p>
+          <p>Create</p>
+          <p>Blog</p>
+          <p>How it works</p>
+          <p>Help centre</p>
+        </div>
+        <div class="col">
+          <h5>Useful Links</h5>
+          <p>Home</p>
+          <p>All NFTs</p>
+          <p>Collectors</p>
+          <p>Features</p>
+          <p>Articles</p>
+        </div>
+        <div class="col">
+          <h5>Get the Latest NEXA Updates</h5>
+          <div class="email-box my-5">
+            <input type="email" class="form-control" placeholder="Your Email">
+            <button class="btn btn-gradient ms-2">SEND</button>
+          </div>
+          <div class="icons-section">
+            <p>Join the NEXA Community</p>
+            <div class="icons d-flex gap-4">
+            <i class="ri-twitter-fill"></i>
+            <i class="ri-instagram-fill"></i>
+            <i class="ri-linkedin-fill"></i>
+            <i class="ri-telegram-fill"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+  <script src="./bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>

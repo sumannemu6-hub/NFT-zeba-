@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+     font-family: "Poppins", sans-serif;
+}
+.btn-pink{
+ background: #FE3697;
+}
+a{
+     text-decoration: none;
+     color: white
+}
+img{
+     height: 100%;
+     width: 100%;
+     object-fit: cover;
+}
+.section-padding{
+   padding-top: 100px;
+   padding-bottom: 100px;  
+}
+.col-30{
+     width: 30%;
+}
+.navbar-brand img{
+     width: 150px;
+}
+.artwork figure{
+     height: 320px;
+     width: 320px;
+     border-radius: 10px;
+     overflow: hidden;
+}
+
+.cards-section{
+ height: 257px;
+ width: 283px;    
+}
+
+
+.collection figure{
+     width: 72px;
+     height: 72px;
+}
+
+.container--inside {
+   
+    height: 7rem;
+    width: 100%;
+    
+}
+
+.carding{
+     width: 19rem;
+}
+
+.carding figure{
+     width: 100px;
+}
+
+.categories .carded figure{
+      width: 397px;
+}
+
+.circle{
+
+      border: 1px solid palevioletred;
+     padding: 0 5px;
+     border-radius: 50%;
+}
+ .email-box {
+      background: #5c6160; /* grey bg */
+      border-radius: 8px;
+      padding: 4px;
+      display: flex;
+      align-items: center;
+      color: white;
+    }
+
+    .email-box input {
+      background: transparent;
+      border: none;
+      color: #fff;
+    }
+ .btn-gradient {
+      background: linear-gradient(45deg, #6a11cb, #2575fc, #ff416c);
+      color: #fff;
+      border: none;
+      font-weight: bold;
+      border-radius: 6px;
+    }
+
+.designation{
+     border: 1px solid #FE3697;
+     padding: 5px 10px;
+     border-radius: 10px;
+     margin-bottom: 6px;
+}
+.pad{
+     margin-top: 10px;
+}
+footer figure{
+     width: 150px;
+}
+.text-part-1{
+     padding-top: 10px ;
+}
+footer i{
+     font-size: 30px;
+}
